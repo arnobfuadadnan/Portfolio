@@ -1,0 +1,98 @@
+{
+    "experiences": [
+        {
+            "id": "1",
+            "time": "06/2025 — 03/2026",
+            "title": "Database and Flutter Developer",
+            "subTitles": [
+                "Full-time",
+                "On-site"
+            ],
+            "company": "Ontek Horizon",
+            "description": "Gained strong experience in database management, ensuring efficient organization, maintenance, and handling of data for application systems. Worked on front-end development, contributing to user interface design and improving user experience. Developed complete end-to-end applications, including both front-end and back-end components, focusing on functionality, performance, and usability. Ensured smooth integration between database systems and application interfaces, and contributed to testing, debugging, and optimization to improve stability and efficiency.",
+            "tech": [
+                "Database Management",
+                "Flutter",
+                "Front-end Development",
+                "Testing",
+                "Debugging"
+            ],
+            "link": "mailto:ontekhorizon@gmail.com"
+        },
+        {
+            "id": "2",
+            "time": "03/2025 — 05/2025",
+            "title": "Executive IT",
+            "subTitles": [
+                "Full-time",
+                "On-site"
+            ],
+            "company": "Rahman Group of Industries",
+            "description": "Handled software and hardware maintenance, ensuring smooth operation of computer systems and IT infrastructure. Monitored and worked with ERP software to support daily operations and data management. Conducted site visits and assisted in audit processes to ensure compliance and efficiency. Diagnosed and resolved technical issues related to CCTV cameras, printers, and computer hardware. Also performed documentation and data-related tasks using Microsoft Word and Microsoft Excel with accuracy and efficiency.",
+            "tech": [
+                "ERP Software",
+                "IT Support",
+                "Hardware Maintenance",
+                "Microsoft Word",
+                "Microsoft Excel"
+            ],
+            "link": "https://www.rgibd.com"
+        },
+        {
+            "id": "3",
+            "time": "02/2024 — 01/2025",
+            "title": "Junior Assistant Engineer",
+            "subTitles": [
+                "Full-time",
+                "On-site"
+            ],
+            "company": "Expand Arch.",
+            "description": "Gained hands-on experience in interior and building design using AutoCAD, focusing on room layout planning, space optimization, and aesthetic interior decoration. Developed detailed architectural drawings and design plans, ensuring accuracy and functionality. Also handled data entry and data management tasks using Microsoft Excel with a high level of precision.",
+            "tech": [
+                "AutoCAD",
+                "Interior Design",
+                "Space Planning",
+                "Data Management",
+                "Microsoft Excel"
+            ],
+            "link": "mailto:expandarch7@gmail.com"
+        },
+        {
+            "id": "4",
+            "time": "10/2021 — 01/2024",
+            "title": "Junior Web Developer",
+            "subTitles": [
+                "Full-time",
+                "On-site"
+            ],
+            "company": "Captcha Software Solution",
+            "description": "Worked on web development and web design projects, contributing to front-end implementation and PHP-based website development. Supported the creation of responsive and user-friendly web interfaces while strengthening practical experience in real-world software development.",
+            "tech": [
+                "PHP",
+                "Web Design",
+                "HTML",
+                "CSS"
+            ],
+            "link": "mailto:info@captchasoft.com"
+        },
+        {
+            "id": "5",
+            "time": "01/2020 — 06/2020",
+            "title": "Junior Software Engineer",
+            "subTitles": [
+                "Internship",
+                "On-site"
+            ],
+            "company": "Captcha Software Solution",
+            "description": "Worked with a team to build a professional company website using HTML, CSS, PHP, and Bootstrap. Contributed to responsive web design and gained hands-on experience in collaborative development, coding, and practical implementation during the internship period.",
+            "tech": [
+                "HTML",
+                "CSS",
+                "PHP",
+                "Bootstrap",
+                "Responsive Web Design"
+            ],
+            "link": "mailto:info@captchasoft.com"
+        }
+    ]
+}
